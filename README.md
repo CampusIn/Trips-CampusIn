@@ -1,32 +1,95 @@
-# React + TypeScript + Vite
+# CampusIn Trips Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Homepage implementation for CampusIn Trips, built with React, TypeScript, Vite, Tailwind v4, GSAP, and Framer Motion.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React 19 + TypeScript
+- Vite 8
+- Tailwind CSS v4
+- GSAP (hero and section entry animations)
+- Framer Motion (GodUI-based interactive components)
+- Oxlint (linting)
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1) Install dependencies
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2) Start development server
+
+```bash
+npm run dev
+```
+
+### 3) Build for production
+
+```bash
+npm run build
+```
+
+### 4) Run lint checks
+
+```bash
+npm run lint
+```
+
+### 5) Preview production build locally
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+```text
+src/
+  components/
+    godui/         # GodUI-inspired interactive components (accordion, parallax, stack, pixel grid)
+    layout/        # Header + mobile menu
+    sections/      # Page sections (hero, trips, why travel, stories, faq, footer)
+    ui/            # Shared UI primitives
+  data/            # Static content/data objects
+  pages/           # Page containers (currently HomePage)
+  App.tsx
+  main.tsx
+
+public/
+  assets/
+    images/
+    videos/
+```
+
+## Current Homepage Sections
+
+- Hero (video background rotation)
+- Upcoming Trips (auto-playing/switchable card carousel)
+- Why Travel With Us (scroll-stack reasons section)
+- The Tribe in Action (parallax photo wall)
+- FAQ (GodUI accordion)
+- Footer (pixel grid background treatment)
+
+## Assets and Media
+
+- Hero videos are served from:
+  - `public/assets/videos/hero-bg.mp4`
+  - `public/assets/videos/hero-bg-2.mp4`
+  - `public/assets/videos/hero-bg-3.mp4`
+- Global favicon is:
+  - `public/assets/images/favicon.svg`
+
+## Internal Notes
+
+- This is a private internal project (not open source).
+- Keep section styles consistent with the current visual language (cream + black base, dot textures, premium motion).
+- Prefer updating data in `src/data/home.ts` where possible instead of hardcoding repeated strings.
+- Before shipping UI changes, run:
+  - `npm run build`
+  - `npm run lint`
+
+## License
+
+Private project. All rights reserved.
