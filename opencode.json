@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "godui": {
+      "type": "local",
+      "command": ["npx", "-y", "@godui/mcp@latest"],
+      "enabled": true
+    }
+  }
+}
