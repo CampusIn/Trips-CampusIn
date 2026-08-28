@@ -117,10 +117,10 @@ export function HeroSection() {
             like-minded explorers.
           </p>
             <div data-hero-cta className="mt-7">
-              <button className="inline-flex items-center gap-2.5 rounded-[0.95rem] bg-paper-100 px-6 py-3 text-sm font-semibold text-ink-950 shadow-[0_20px_45px_-28px_rgba(0,0,0,0.55)] transition hover:-translate-y-0.5 hover:bg-paper-200 sm:text-base">
+              <a href="#group-trips" className="inline-flex items-center gap-2.5 rounded-[0.95rem] bg-paper-100 px-6 py-3 text-sm font-semibold !text-ink-950 shadow-[0_20px_45px_-28px_rgba(0,0,0,0.55)] transition hover:-translate-y-0.5 hover:bg-paper-200 sm:text-base">
                 Explore Upcoming Trips
                 <span aria-hidden="true">→</span>
-              </button>
+              </a>
             </div>
           </div>
         </div>

@@ -35,13 +35,7 @@ export function MobileMenu({ links, open, onClose }: MobileMenuProps) {
             </a>
           ))}
         </nav>
-        <a
-          href="/#trips"
-          onClick={onClose}
-          className="mt-8 block text-center w-full rounded-full border border-white/35 bg-[#f7f4e9] px-6 py-2.5 text-sm font-bold text-black transition hover:bg-[#eae4d2]"
-        >
-          Plan Your Escape
-        </a>
+
       </aside>
     </>
   )
