@@ -1,8 +1,8 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import hikingVideo from '../../../hiking video.mp4'
-import trekkingVideo from '../../../trekking.mp4'
+import hikingVideo from '../../assets/hiking video.mp4'
+import trekkingVideo from '../../assets/trekking.mp4'
 import { Container } from '../ui/Container'
 
 gsap.registerPlugin(ScrollTrigger)
