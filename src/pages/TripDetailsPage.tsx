@@ -200,8 +200,9 @@ export function TripDetailsPage() {
                   <input
                     type="date"
                     value={startDate}
-                    onChange={(e) => setStartDate(e.target.value)}
-                    className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm outline-none focus:border-black"
+                    disabled
+                    readOnly
+                    className="w-full rounded-lg border border-gray-300 bg-gray-50 text-gray-500 cursor-not-allowed px-3 py-2 text-sm outline-none"
                   />
                 </div>
                 <div>
@@ -209,8 +210,9 @@ export function TripDetailsPage() {
                   <input
                     type="date"
                     value={endDate}
-                    onChange={(e) => setEndDate(e.target.value)}
-                    className="w-full rounded-lg border border-gray-300 px-3 py-2 text-sm outline-none focus:border-black"
+                    disabled
+                    readOnly
+                    className="w-full rounded-lg border border-gray-300 bg-gray-50 text-gray-500 cursor-not-allowed px-3 py-2 text-sm outline-none"
                   />
                 </div>
               </div>
