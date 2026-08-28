@@ -62,27 +62,7 @@ export function TicketPrinter({
           boxShadow: 'none', // Remove heavy shadow for the PNG output
         }
       })
-      const text = `
-=================================
-  CAMPUSIN AIR - BOARDING PASS
-=================================
-Passenger : ${customerName.toUpperCase()}
-From      : Chandigarh (CHD)
-To        : Manali (MNL)
-Date      : Mar 20, 2026
-Time      : 10:30 PM
-Flight    : TR 0123
-Gate      : 12
-Seat      : 15F
-Package   : ${product.replace('Manali - ', '').toUpperCase()}
-Total     : ${totalAmount}
-=================================
-ACTION REQUIRED:
-To confirm and book your spot, 
-please fill out this Google Form:
-https://forms.gle/CampusInTrips
-=================================
-    `
+
       const link = document.createElement('a')
       link.download = `Boarding_Pass_${customerName.replace(/\s+/g, '_')}.png`
       link.href = dataUrl
@@ -96,7 +76,7 @@ https://forms.gle/CampusInTrips
     setIsDragging(true)
   }
 
-  const handleDragEnd = (e: any, info: any) => {
+  const handleDragEnd = (_e: any, info: any) => {
     setIsDragging(false)
     const offset = Math.max(Math.abs(info.offset.x), info.offset.y)
     const velocity = Math.max(Math.abs(info.velocity.x), info.velocity.y)
