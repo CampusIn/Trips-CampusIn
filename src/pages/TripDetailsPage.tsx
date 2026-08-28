@@ -244,8 +244,6 @@ export function TripDetailsPage() {
 
               <TicketPrinter
                 customerName={`${travelers} Traveler${travelers > 1 ? 's' : ''}`}
-                product={`Manali - ${packageOption}`}
-                totalAmount={`₹${total.toLocaleString('en-IN')}`}
               />
 
               <div className="mt-4 flex items-center justify-between text-xs">

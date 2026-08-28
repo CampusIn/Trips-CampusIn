@@ -4,14 +4,10 @@ import { toPng } from 'html-to-image'
 
 interface TicketPrinterProps {
   customerName?: string
-  product?: string
-  totalAmount?: string
 }
 
 export function TicketPrinter({
   customerName = 'Guest Traveler',
-  product = 'Manali — Sissu & Kasol',
-  totalAmount = '₹12,998',
 }: TicketPrinterProps) {
   const [isPrinting, setIsPrinting] = useState(false)
   const [isPrintComplete, setIsPrintComplete] = useState(false)
