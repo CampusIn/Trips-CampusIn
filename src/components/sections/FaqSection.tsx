@@ -41,13 +41,13 @@ export function FaqSection() {
       <Container>
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-14">
           <div className="max-w-xl pt-2">
-            <p className="mb-3 text-xs tracking-[0.18em] text-ink-600 uppercase">FAQ</p>
-            <h2 className="text-4xl leading-[1.04] font-semibold tracking-[-0.02em] text-ink-950 md:text-5xl">
+            <p className="mb-3 text-xs font-semibold tracking-[0.18em] text-ink-600 uppercase">FAQ</p>
+            <h2 className="text-4xl leading-[1.02] font-extrabold tracking-[-0.025em] text-ink-950 md:text-5xl">
               Frequently
               <br />
               Asked <span className="font-serif italic">Questions</span>
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-ink-700 md:text-xl md:leading-[1.35]">
+            <p className="mt-6 text-base leading-relaxed text-ink-700 md:text-lg md:leading-[1.5]">
               Everything you need to know before planning your next campus adventure.
             </p>
           </div>

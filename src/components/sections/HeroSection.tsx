@@ -1,17 +1,15 @@
 import { useLayoutEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import hikingVideo from '../../../hiking video.mp4'
+import trekkingVideo from '../../../trekking.mp4'
 import { Container } from '../ui/Container'
 
 gsap.registerPlugin(ScrollTrigger)
 
 export function HeroSection() {
   const sectionRef = useRef<HTMLElement | null>(null)
-  const heroVideos = [
-    `${import.meta.env.BASE_URL}assets/videos/hero-bg.mp4`,
-    `${import.meta.env.BASE_URL}assets/videos/hero-bg-2.mp4`,
-    `${import.meta.env.BASE_URL}assets/videos/hero-bg-3.mp4`,
-  ]
+  const heroVideos = [hikingVideo, trekkingVideo]
   const [videoIndex, setVideoIndex] = useState(0)
 
   useLayoutEffect(() => {
@@ -86,6 +84,7 @@ export function HeroSection() {
   return (
     <section ref={sectionRef} className="relative min-h-screen overflow-hidden text-paper-100" data-hero-shell>
       <video
+        key={heroVideos[videoIndex]}
         data-hero-bg
         className="absolute inset-0 h-full w-full object-cover"
         src={heroVideos[videoIndex]}
@@ -108,16 +107,17 @@ export function HeroSection() {
           <div className="mx-auto max-w-[1220px]">
             <h1
               data-hero-title
-              className="mx-auto max-w-[980px] text-balance text-center text-3xl leading-[1.2] font-medium sm:text-4xl lg:text-5xl xl:text-6xl"
+              className="mx-auto max-w-[980px] text-balance text-center text-3xl leading-[1.15] font-extrabold sm:text-4xl lg:text-5xl xl:text-6xl"
             >
               Travel with Strangers. Return with Stories.
             </h1>
-          <p data-hero-subtitle className="mx-auto mt-6 max-w-4xl text-sm text-paper-100 sm:text-base lg:text-xl [text-shadow:0_2px_10px_rgba(0,0,0,0.45)]">
+          <p className="mt-3 font-serif text-2xl leading-none text-[#f2e7d2] md:text-3xl">Collect unforgettable stories.</p>
+          <p data-hero-subtitle className="mx-auto mt-6 max-w-4xl text-sm leading-relaxed text-paper-100/95 sm:text-base lg:text-xl [text-shadow:0_2px_10px_rgba(0,0,0,0.45)]">
             Weekend adventures, backpacking trips, and unforgettable travel experiences with a community of
             like-minded explorers.
           </p>
             <div data-hero-cta className="mt-7">
-              <button className="inline-flex items-center gap-2.5 rounded-[0.95rem] bg-paper-100 px-6 py-3 text-sm font-medium text-ink-950 shadow-[0_20px_45px_-28px_rgba(0,0,0,0.55)] transition hover:-translate-y-0.5 hover:bg-paper-200 sm:text-base">
+              <button className="inline-flex items-center gap-2.5 rounded-[0.95rem] bg-paper-100 px-6 py-3 text-sm font-semibold text-ink-950 shadow-[0_20px_45px_-28px_rgba(0,0,0,0.55)] transition hover:-translate-y-0.5 hover:bg-paper-200 sm:text-base">
                 Explore Upcoming Trips
                 <span aria-hidden="true">→</span>
               </button>
@@ -125,12 +125,6 @@ export function HeroSection() {
           </div>
         </div>
 
-        <ul data-hero-points className="grid w-full gap-2 pb-4 text-center text-xs text-paper-100 sm:text-sm md:grid-cols-2 xl:grid-cols-4 xl:text-base [text-shadow:0_2px_10px_rgba(0,0,0,0.45)]">
-          <li>Fixed Departures</li>
-          <li>Pickup &amp; Drop from Chandigarh</li>
-          <li>15-Member Curated Groups</li>
-          <li>No Hidden Costs</li>
-        </ul>
       </Container>
     </section>
   )

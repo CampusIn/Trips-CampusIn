@@ -80,7 +80,7 @@ export function WhyTravelSection() {
         </span>
         <span className="font-serif text-4xl leading-none text-[#a89a7b] md:text-5xl">{String(index + 1).padStart(2, '0')}</span>
       </div>
-      <h3 className="text-xl leading-tight font-semibold tracking-[-0.02em] md:text-2xl">{reason.title}</h3>
+      <h3 className="text-xl leading-tight font-bold tracking-[-0.02em] md:text-2xl">{reason.title}</h3>
       <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[#3c403f] md:text-lg">{reason.detail}</p>
     </article>
   )
@@ -95,18 +95,18 @@ export function WhyTravelSection() {
           <div className="sticky top-0 z-20 flex h-[41vh] min-h-[250px] flex-col items-start justify-center bg-[#0a0a0a] pb-2 [background-image:radial-gradient(circle_at_center,rgba(255,255,255,0.24)_1px,transparent_1px)] [background-size:28px_28px]">
             <p className="mb-3 text-[0.65rem] tracking-[0.16em] text-white/70 uppercase">Why Travel With Us?</p>
             <h2 className="text-3xl leading-[1.07] font-semibold tracking-[-0.02em] md:text-5xl">
+              Explore.
+              {' '}
               Connect.
               {' '}
-              Ask.
-              {' '}
-              Decide.
+              Discover.
               <br />
-              <span className="font-serif italic">Ship.</span>
+              <span className="font-serif italic">Together.</span>
             </h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/78 md:text-xl">
-              Connect the tools you already use. Ask the questions your team already debates. Get answers that show
-              their work.
+              Join curated student group trips designed for real connections. Explore breathtaking destinations, make lifelong friends, and experience the world without the stress of planning.
             </p>
+            <p className="mt-2 font-caveat text-3xl text-white/70">Worth the trip.</p>
           </div>
 
           <ScrollStack className="-mt-6 min-h-[185vh] sm:min-h-[210vh]" baseScale={0.92} peek={16} blur pinTop="20vh">
@@ -118,18 +118,18 @@ export function WhyTravelSection() {
           <div className="sticky top-0 flex h-screen flex-col items-start justify-center self-start">
             <p className="mb-3 text-[0.65rem] tracking-[0.16em] text-white/70 uppercase">Why Travel With Us?</p>
             <h2 className="text-3xl leading-[1.07] font-semibold tracking-[-0.02em] md:text-5xl">
+              Explore.
+              {' '}
               Connect.
               {' '}
-              Ask.
-              {' '}
-              Decide.
+              Discover.
               <br />
-              <span className="font-serif italic">Ship.</span>
+              <span className="font-serif italic">Together.</span>
             </h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-white/78 md:text-xl">
-              Connect the tools you already use. Ask the questions your team already debates. Get answers that show
-              their work.
+              Join curated student group trips designed for real connections. Explore breathtaking destinations, make lifelong friends, and experience the world without the stress of planning.
             </p>
+            <p className="mt-2 font-caveat text-3xl text-white/70">Worth the trip.</p>
           </div>
 
           <ScrollStack className="min-h-[285vh]" baseScale={0.9} peek={20} blur pinTop="10vh">

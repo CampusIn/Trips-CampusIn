@@ -2,6 +2,7 @@ import { type TouchEvent, useEffect, useLayoutEffect, useRef, useState } from 'r
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { upcomingTrips } from '../../data/home'
+import { Link } from 'react-router-dom'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -149,8 +150,9 @@ export function UpcomingTripsSection() {
     <section ref={sectionRef} id="group-trips" className="cream-dot-texture bg-[#f7f4e9] py-14 text-[#0f1015] md:py-18">
       <div className="mx-auto w-full max-w-[1520px] px-4 md:px-6">
         <header data-upcoming-heading className="mb-8 text-center md:mb-11">
-          <h2 className="text-xl font-semibold tracking-[-0.02em] md:text-[2.5rem]">Upcoming Group Trips</h2>
-          <p className="mt-2 text-sm text-[#8b929f] md:text-base">Curated experiences designed for connection and calm.</p>
+          <h2 className="text-2xl font-extrabold tracking-[-0.02em] md:text-[2.7rem]">Upcoming Group Trips</h2>
+          <p className="mt-2 font-serif text-2xl text-[#5b5f67] md:text-3xl">Five days away from ordinary.</p>
+          <p className="mt-3 text-sm leading-relaxed text-[#7b8492] md:text-base">Curated experiences designed for connection and calm.</p>
         </header>
 
         <div className="mx-auto max-w-[460px]">
@@ -176,13 +178,15 @@ export function UpcomingTripsSection() {
                       loading="lazy"
                       className="h-[180px] w-full object-cover md:h-[205px]"
                     />
-                    <div className="space-y-3.5 p-4">
+                    <div className="space-y-3.5 p-5">
                       <div className="flex items-start justify-between gap-3">
-                        <h3 className="text-[0.95rem] leading-tight font-semibold tracking-[-0.01em] md:text-[1.1rem]">{trip.title}</h3>
-                        <span className="mt-1 rounded-xl bg-[#f0f2f5] px-2.5 py-1 text-[0.65rem] font-medium text-[#383e49] md:text-xs">Featured</span>
+                        <h3 className="text-[1.02rem] leading-tight font-bold tracking-[-0.01em] text-[#121317] md:text-[1.2rem]">{trip.title}</h3>
+                        <span className="mt-1 rounded-xl bg-[#f0f2f5] px-2.5 py-1 text-[0.65rem] font-semibold text-[#383e49] md:text-xs">Featured</span>
                       </div>
 
-                      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[#8d95a2]">
+                      <p className="font-serif text-lg text-[#636a78]">The mountains are calling.</p>
+
+                      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[#7f8897]">
                         <p className="inline-flex items-center gap-1 text-xs md:text-sm">
                           <CalendarIcon />
                           <span>{trip.date}</span>
@@ -205,15 +209,15 @@ export function UpcomingTripsSection() {
 
                       <div className="flex flex-wrap items-end justify-between gap-2">
                         <div>
-                          <p className="text-[0.65rem] text-[#8f98a5] md:text-xs">Starting from</p>
-                          <p className="text-lg font-semibold tracking-[-0.02em] md:text-2xl">₹{trip.price}</p>
+                          <p className="text-[0.65rem] font-medium text-[#8f98a5] md:text-xs">Starting from</p>
+                          <p className="text-[1.4rem] font-extrabold tracking-[-0.02em] text-[#121317] md:text-[2rem]">₹{trip.price}</p>
                         </div>
-                        <button
-                          type="button"
-                          className="rounded-[0.8rem] bg-[#2d2f33] px-4 py-1.5 text-xs font-medium text-white transition hover:bg-[#1f2124]"
+                        <Link
+                          to="/trip/manali"
+                          className="rounded-[0.8rem] bg-[#2d2f33] px-4 py-1.5 text-xs font-semibold !text-[#ffffff] transition hover:bg-[#1f2124]"
                         >
                           View Details
-                        </button>
+                        </Link>
                       </div>
                     </div>
                   </article>
@@ -238,7 +242,7 @@ export function UpcomingTripsSection() {
         <div data-upcoming-see-all className="mt-10 flex justify-center md:mt-14">
           <button
             type="button"
-            className="inline-flex items-center gap-2 rounded-[0.95rem] bg-[#2f3136] px-5 py-2 text-sm font-medium text-white transition hover:bg-[#212327]"
+            className="inline-flex items-center gap-2 rounded-[0.95rem] bg-[#2f3136] px-5 py-2 text-sm font-semibold text-white transition hover:bg-[#212327]"
           >
             See All
             <span aria-hidden="true">→</span>

@@ -93,7 +93,7 @@ const Accordion = React.forwardRef<HTMLDivElement, AccordionProps>(
                   aria-controls={panelId}
                   disabled={item.disabled}
                   onClick={() => toggle(item.value)}
-                  className="flex flex-1 items-center justify-between gap-4 px-6 py-6 text-left text-xl font-semibold text-ink-950 [transition:background_150ms_ease] group-data-[open=false]:hover:bg-[#eef1f6] focus:outline-none disabled:pointer-events-none disabled:opacity-50"
+                  className="flex flex-1 items-center justify-between gap-4 px-6 py-6 text-left text-lg font-bold text-ink-950 [transition:background_150ms_ease] group-data-[open=false]:hover:bg-[#eef1f6] focus:outline-none disabled:pointer-events-none disabled:opacity-50 md:text-xl"
                 >
                   {item.title}
                   {PlusIcon}
@@ -120,7 +120,7 @@ const Accordion = React.forwardRef<HTMLDivElement, AccordionProps>(
                       initial={reduceMotion ? false : { y: -preset.lift }}
                       animate={{ y: 0 }}
                       transition={reduceMotion ? undefined : { ...contentSpring, delay: 0.03 }}
-                      className="px-6 pb-6 pt-0 text-base leading-relaxed text-ink-700"
+                      className="px-6 pb-6 pt-0 text-sm leading-relaxed text-ink-700 md:text-base"
                     >
                       {item.content}
                     </motion.div>

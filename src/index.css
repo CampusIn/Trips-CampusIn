@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Jost:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Outfit:wght@400;500;600;700;800&display=swap');
 @import 'tailwindcss';
 
 @theme {
@@ -25,11 +25,12 @@
   --color-paper-300: #d9e2ec;
   --color-paper-400: #bcccdc;
 
-  --font-fkgroteskneue: 'Jost', sans-serif;
-  --font-fkscreamer: 'Jost', sans-serif;
-  --font-fkdisplay: 'Jost', sans-serif;
+  --font-fkgroteskneue: 'Outfit', sans-serif;
+  --font-fkscreamer: 'Outfit', sans-serif;
+  --font-fkdisplay: 'Outfit', sans-serif;
   --font-sans: var(--font-fkgroteskneue);
   --font-serif: 'Instrument Serif', serif;
+  --font-caveat: 'Caveat', cursive;
 }
 
 * {
@@ -47,9 +48,25 @@ body {
   background: #f7f4e9;
   color: var(--color-hillside-ink);
   font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: 0.01em;
   overflow-x: hidden;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+  letter-spacing: -0.02em;
+}
+
+.font-caveat {
+  font-family: var(--font-caveat);
 }
 
 .cream-dot-texture {

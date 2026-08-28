@@ -35,16 +35,17 @@ export function PhotoBoothSection() {
         className="pb-14"
         header={
           <div className="mx-auto w-full max-w-[1660px] px-5 pt-16 md:px-8 md:pt-20">
-            <div className="grid gap-8 lg:grid-cols-[1.15fr_1fr] lg:items-end">
+            <div className="grid gap-8 lg:grid-cols-[1.15fr_1fr] lg:items-center">
               <div>
-                <p className="mb-5 text-sm font-semibold tracking-[0.16em] text-[#7037ef] uppercase">The Tribe in Action</p>
-                <h2 className="text-4xl leading-[1.02] font-semibold tracking-[-0.03em] md:text-6xl lg:text-7xl">
+                <p className="mb-5 text-sm font-semibold tracking-[0.16em] text-[#EA580C] uppercase">The Tribe in Action</p>
+                <h2 className="text-4xl leading-[1.02] font-extrabold tracking-[-0.03em] md:text-6xl lg:text-7xl">
                   These are stock photos.
                   <br />
-                  <span className="text-[#7037ef]">Your memories go here next.</span>
+                  <span className="font-serif italic text-[#fb923c]">Your memories go here next.</span>
                 </h2>
+                <p className="mt-4 font-caveat text-3xl text-[#fdba74]">Memories loading...</p>
               </div>
-              <p className="max-w-[640px] text-lg leading-relaxed text-[#eef1ee] md:text-2xl">
+              <p className="max-w-[640px] text-base leading-relaxed text-[#dce4dd] md:text-xl">
                 We are using placeholders right now. Once you share your trip photos, this section becomes your real
                 memory wall with your students, moments, and stories.
               </p>

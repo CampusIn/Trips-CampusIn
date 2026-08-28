@@ -28,33 +28,34 @@ export function Footer() {
         <div className="relative z-10">
           <div className="grid gap-8 border-b border-white/15 pb-10 lg:grid-cols-[1.55fr_1fr] lg:items-center">
             <div>
-              <h2 className="text-5xl leading-[0.96] font-semibold tracking-[-0.02em] md:text-6xl lg:text-7xl">
+              <h2 className="text-3xl leading-[1] font-extrabold tracking-[-0.02em] md:text-4xl lg:text-5xl">
                 Plan less.
                 <br />
                 <span className="text-[#cfc5ad]">Travel better.</span>
               </h2>
-              <p className="mt-6 font-serif text-2xl text-[#dacfba] md:text-3xl">Your campus memories start with one call.</p>
+              <p className="mt-6 font-serif text-lg text-[#dacfba] md:text-xl">Your next great adventure is just a click away.</p>
             </div>
 
             <div className="lg:border-l lg:border-white/15 lg:pl-10">
-              <p className="max-w-md text-lg leading-relaxed text-[#d8cebc] md:text-xl">
-                Book a focused call to plan destinations, dates, budgets, and experiences tailored for your student community.
+              <p className="max-w-md text-sm leading-relaxed text-[#d8cebc] md:text-base">
+                Join our community of student travelers. Discover upcoming trips, explore new destinations, and create unforgettable memories with your peers.
               </p>
               <a
-                href="#contact"
-                className="mt-6 inline-flex h-12 items-center rounded-full border border-[#d8cebc]/65 bg-[#f6f1e3]/8 px-7 text-base font-semibold text-[#f6f1e3] transition hover:bg-[#f6f1e3]/16"
+                href="/#trips"
+                className="mt-6 inline-flex h-12 items-center rounded-full border border-[#d8cebc]/65 bg-[#f6f1e3]/8 px-7 text-base font-bold text-[#f6f1e3] transition hover:bg-[#f6f1e3]/16"
               >
-                Book Campus Call
+                Explore Upcoming Trips
               </a>
             </div>
           </div>
 
           <div className="grid gap-10 border-b border-white/15 py-10 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
             <div>
-              <p className="text-4xl font-semibold tracking-[-0.02em]">CampusIn Trips</p>
-              <p className="mt-4 max-w-sm text-xl leading-relaxed text-[#d8cebc]">
+              <p className="text-3xl font-extrabold tracking-[-0.02em]">CampusIn Trips</p>
+              <p className="mt-4 max-w-sm text-base leading-relaxed text-[#d8cebc]">
                 Curated student journeys designed for friendships, stories, and growth beyond campus walls.
               </p>
+              <p className="mt-3 font-caveat text-2xl text-[#e2d5b8]">See you on the road!</p>
               <div className="mt-6 flex gap-3">
                 {['X', 'IG', 'IN'].map((label) => (
                   <a
@@ -71,8 +72,8 @@ export function Footer() {
 
             {footerColumns.map((column) => (
               <div key={column.heading}>
-                <p className="mb-3 text-xs tracking-[0.16em] text-[#cbbfa4] uppercase">{column.heading}</p>
-                <ul className="space-y-2.5 text-lg text-[#f6f1e3]">
+                <p className="mb-3 text-xs font-semibold tracking-[0.16em] text-[#cbbfa4] uppercase">{column.heading}</p>
+                <ul className="space-y-2.5 text-sm font-medium text-[#f6f1e3] md:text-base">
                   {column.links.map((link) => (
                     <li key={link}>
                       <a href="#" className="transition hover:text-[#cbbfa4]">
@@ -85,7 +86,7 @@ export function Footer() {
             ))}
           </div>
 
-          <div className="pt-6 text-base text-[#cbbfa4] md:flex md:items-center md:justify-between">
+          <div className="pt-6 text-sm text-[#cbbfa4] md:flex md:items-center md:justify-between">
             <p>© {new Date().getFullYear()} CampusIn Trips. All rights reserved.</p>
             <div className="mt-3 flex gap-5 md:mt-0">
               <a href="#" className="transition hover:text-[#f6f1e3]">

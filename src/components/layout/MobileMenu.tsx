@@ -19,7 +19,7 @@ export function MobileMenu({ links, open, onClose }: MobileMenuProps) {
         aria-hidden={!open}
       >
         <div className="mb-8 flex items-center justify-between">
-          <p className="text-xl font-semibold tracking-[0.04em]">CampusIn Trips</p>
+          <p className="text-xl font-bold tracking-[0.03em]">CampusIn Trips</p>
           <button
             type="button"
             onClick={onClose}
@@ -28,19 +28,20 @@ export function MobileMenu({ links, open, onClose }: MobileMenuProps) {
             Close
           </button>
         </div>
-        <nav className="flex flex-col gap-4 text-base">
+        <nav className="flex flex-col gap-4 text-base font-semibold tracking-[0.01em]">
           {links.map((link) => (
             <a key={link.label} href={link.href} onClick={onClose} className="border-b border-white/12 pb-2.5 text-[#f7f4e9] transition hover:text-[#cfc5ad]">
               {link.label}
             </a>
           ))}
         </nav>
-        <button
-          type="button"
-          className="mt-8 w-full rounded-full border border-white/35 bg-[#f7f4e9] px-6 py-2.5 text-sm font-semibold text-black transition hover:bg-[#eae4d2]"
+        <a
+          href="/#trips"
+          onClick={onClose}
+          className="mt-8 block text-center w-full rounded-full border border-white/35 bg-[#f7f4e9] px-6 py-2.5 text-sm font-bold text-black transition hover:bg-[#eae4d2]"
         >
           Plan Your Escape
-        </button>
+        </a>
       </aside>
     </>
   )
